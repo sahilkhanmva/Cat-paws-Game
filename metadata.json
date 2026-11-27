@@ -1,0 +1,6 @@
+{
+  "name": "Cat Dash: Crazy Paws",
+  "description": "A vibrant 3D endless runner game starring Max the mischievous orange cat. Run fast, jump crazy, dodge moving trains and robo-dogs, and collect Golden Fish across 7 procedural worlds!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
